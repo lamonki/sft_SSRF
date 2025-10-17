@@ -1,0 +1,31 @@
+# 忽略大型模型文件
+Qwen3-1.7B/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# 忽略训练输出
+finetuned_models/
+final_model/
+lora_adapter/
+
+# Python 相关
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.env
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
